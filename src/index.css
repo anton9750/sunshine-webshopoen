@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coffee-50: #f8f1e9;
+  --color-coffee-800: #5C4033;
+  --color-coffee-900: #3C2F2F;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* Eventuelle ekstra styles her */
+body {
+  font-feature-settings: "kern";
+}
